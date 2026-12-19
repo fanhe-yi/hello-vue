@@ -297,7 +297,7 @@ export default {
     "form.month": "clampDay",
   },
   mounted() {
-    document.title = "紫微斗數排盤｜命理工具｜梵和易學";
+    document.title = "紫微斗數排盤｜命理工具｜凡和易學";
     this.fetchTimeOptions();
   },
   methods: {

@@ -1,7 +1,7 @@
 <template>
   <div class="admin-page">
     <div class="admin-card">
-      <h2>梵和易學｜後台管理</h2>
+      <h2>凡和易學｜後台管理</h2>
       <p class="subtitle">這裡只有你看得到，用來管理預約與不開放時段。</p>
 
       <!-- 未登入：顯示登入區 -->

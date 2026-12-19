@@ -3,7 +3,7 @@
     <div class="articles-card reveal">
       <!-- Header -->
       <div class="page-header">
-        <div class="seal-mark" aria-hidden="true">梵</div>
+        <div class="seal-mark" aria-hidden="true">凡</div>
         <p class="eyebrow">JOURNAL · 文章</p>
         <h1 class="title">命理 · 生活 · 碎念</h1>
         <p class="subtitle">

@@ -5,7 +5,7 @@
       <div v-if="lineProfile.displayName" class="line-header">
         <p>嗨，{{ lineProfile.displayName }} 👋</p>
         <p class="line-sub">
-          這裡是梵和易學的預約表單，資料會綁定你的 LINE 帳號。
+          這裡是凡和易學的預約表單，資料會綁定你的 LINE 帳號。
         </p>
       </div>
 
@@ -188,9 +188,9 @@ export default {
       },
 
       services: [
-        { id: "name", title: "姓名學", price: 2000 },
-        { id: "ziwei", title: "紫微斗數", price: 2400 },
-        { id: "bazi", title: "四柱八字", price: 2400 },
+        { id: "name", title: "改名服務", price: 6000 },
+        { id: "ziwei", title: "紫微斗數", price: 1800 },
+        { id: "bazi", title: "四柱八字", price: 1200 },
         { id: "fengshui", title: "風水堪輿", price: 10000 },
       ],
       allTimeSlots: [

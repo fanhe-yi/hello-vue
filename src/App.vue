@@ -5,8 +5,8 @@
         <!-- 品牌區 -->
         <div class="brand-area">
           <router-link to="/" class="brand-title" @click="closeMenu">
-            <span class="brand-mark" aria-hidden="true">梵</span>
-            <span class="brand-name">梵和易學</span>
+            <span class="brand-mark" aria-hidden="true">凡</span>
+            <span class="brand-name">凡和易學</span>
           </router-link>
 
           <!-- 桌面：社群 icon（SVG 版） -->

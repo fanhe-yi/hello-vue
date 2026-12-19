@@ -43,7 +43,7 @@
 export default {
   name: "ToolsView",
   mounted() {
-    document.title = "命理工具｜梵和易學";
+    document.title = "命理工具｜凡和易學";
   },
 };
 </script>

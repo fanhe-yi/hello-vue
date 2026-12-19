@@ -222,7 +222,7 @@ export default {
     "form.month": "clampDay",
   },
   mounted() {
-    document.title = "八字排盤｜命理工具｜梵和易學";
+    document.title = "八字排盤｜命理工具｜凡和易學";
     this.fetchTimeOptions();
   },
   methods: {

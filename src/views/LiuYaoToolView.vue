@@ -788,7 +788,7 @@ export default {
     },
   },
   mounted() {
-    document.title = "六爻卜卦｜命理工具｜梵和易學";
+    document.title = "六爻卜卦｜命理工具｜凡和易學";
     this.visitorId = getVisitorId();
   },
   methods: {

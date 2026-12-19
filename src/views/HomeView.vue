@@ -4,8 +4,8 @@
     <div class="home-overlay card hero-card-main reveal">
       <section class="hero-text">
         <div class="hero-eyebrow-wrap">
-          <span class="hero-seal" aria-hidden="true">梵</span>
-          <p class="hero-eyebrow">梵和易學 · FAN HE</p>
+          <span class="hero-seal" aria-hidden="true">凡</span>
+          <p class="hero-eyebrow">凡和易學 · FAN HE</p>
         </div>
 
         <h1 class="hero-title">
@@ -75,7 +75,7 @@
             class="hero-cta"
             @click="trackBookingClick('home_process_booking')"
           >
-            <span>我想預約命理諮詢（NT$ 600 / 30 分起）</span>
+            <span>我想預約命理諮詢（NT$ 800 起）</span>
             <span class="hero-cta-arrow" aria-hidden="true">→</span>
           </router-link>
         </div>
@@ -188,10 +188,10 @@
       </section>
     </div>
 
-    <!-- —— ⑤ 理念三卡（梵和易學的解盤態度） —— -->
+    <!-- —— ⑤ 理念三卡（凡和易學的解盤態度） —— -->
     <section class="philosophy-section reveal" style="--reveal-delay: 240ms">
       <div class="philosophy-header">
-        <span class="philosophy-eyebrow">梵和易學的解盤態度</span>
+        <span class="philosophy-eyebrow">凡和易學的解盤態度</span>
         <h2 class="philosophy-title">你會遇到的我</h2>
         <span class="philosophy-divider" aria-hidden="true"></span>
       </div>
@@ -233,7 +233,7 @@ export default {
       faqs: [
         {
           q: "第一次預約建議哪個項目？",
-          a: "如果有具體要解的議題（換工作、感情狀況、流年運勢等），建議「紫微斗數」或「四柱八字」50 分鐘版本，能聊得深一些。如果只是想針對單一具體問題試試看，「文王卦占卜」一次 600 元也很適合。",
+          a: "如果有具體要解的議題（換工作、感情狀況、流年運勢等），建議「紫微斗數」或「四柱八字」45 分鐘版本，能聊得深一些。如果只是想針對單一具體問題試試看，「文王卦占卜」一次 800 元也很適合。",
         },
         {
           q: "諮詢前需要準備什麼？",

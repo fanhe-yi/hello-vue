@@ -3,7 +3,7 @@
     <div class="booking-card reveal">
       <!-- Header -->
       <div class="booking-header">
-        <div class="seal-mark" aria-hidden="true">梵</div>
+        <div class="seal-mark" aria-hidden="true">凡</div>
         <p class="eyebrow">PREDESTINED CONSULTATION</p>
         <h1 class="title">論命預約</h1>
         <p class="subtitle">
@@ -257,14 +257,14 @@ export default {
   data() {
     return {
       services: [
-        { id: "name", title: "改名", price: 3000, unit: "50 分" },
-        { id: "ziwei", title: "紫微斗數", price: 1200, unit: "45 分" },
-        { id: "bazi", title: "四柱八字", price: 1200, unit: "45 分" },
-        { id: "liuyao", title: "文王卦占卜", price: 600, unit: "1 小時" },
+        { id: "name", title: "改名服務", price: 6000, unit: "50 分鐘" },
+        { id: "ziwei", title: "紫微斗數", price: 1800, unit: "45 分鐘" },
+        { id: "bazi", title: "四柱八字", price: 1200, unit: "45 分鐘" },
+        { id: "liuyao", title: "文王卦占卜", price: 800, unit: "1 小時" },
         // { id: "fengshui", title: "風水堪輿", price: 10000, unit: "次" }, // 暫停接案，未來想開放時把這行恢復
-        { id: "newborn", title: "新生兒取名", price: 1600, unit: "45 分" },
-        { id: "chat_line", title: "姓名鑑定", price: 800, unit: "30 分" },
-        { id: "name_family", title: "姓名鑑定全家餐（4 人）", price: 2800, unit: "60 分" },
+        { id: "newborn", title: "新生兒取名", price: 3000, unit: "45 分鐘" },
+        { id: "chat_line", title: "姓名鑑定", price: 1000, unit: "20 分鐘" },
+        { id: "name_family", title: "姓名鑑定全家餐（4 人）", price: 3600, unit: "60 分鐘" },
       ],
       allTimeSlots: [
         "09:00(線上)",

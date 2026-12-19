@@ -8,8 +8,8 @@
         <!-- 照片 -->
         <div class="photo-box">
           <div class="photo-frame">
-            <img src="@/assets/casper-profile.jpg" alt="梵和易學 · 陳逸" />
-            <div class="photo-seal" aria-hidden="true">梵</div>
+            <img src="@/assets/casper-profile.jpg" alt="凡和易學 · 陳逸" />
+            <div class="photo-seal" aria-hidden="true">凡</div>
           </div>
         </div>
 
@@ -189,8 +189,8 @@ export default {
           title: "姓名鑑定",
           desc: "依命主選擇的問題，進行命盤結構諮詢與未來結果分析之文字說明。",
           method: "文字解析 / LINE 語音",
-          price: 800,
-          unit: "30 分",
+          price: 1000,
+          unit: "20 分鐘",
         },
       ],
     };

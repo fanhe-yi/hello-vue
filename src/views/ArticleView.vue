@@ -11,7 +11,7 @@
           <span>回文章列表</span>
         </router-link>
 
-        <p class="eyebrow">梵和易學 · JOURNAL</p>
+        <p class="eyebrow">凡和易學 · JOURNAL</p>
 
         <h1 class="title">{{ article.title }}</h1>
 
@@ -187,7 +187,7 @@ export default {
       return window.location.href;
     },
     shareTitle() {
-      return `${this.article.title || "文章"} ｜梵和易學`;
+      return `${this.article.title || "文章"} ｜凡和易學`;
     },
     shareLineUrl() {
       return `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(this.shareUrl)}`;
@@ -386,7 +386,7 @@ export default {
        ============================================ */
     applySeoMeta() {
       const a = this.article || {};
-      const SITE = "梵和易學";
+      const SITE = "凡和易學";
       const AUTHOR = "陳逸";
 
       // 標題：文章名｜站名
